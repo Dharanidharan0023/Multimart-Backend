@@ -1,0 +1,6 @@
+@MultiMart2_HostAddress = http://localhost:5172
+
+GET {{MultiMart2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
